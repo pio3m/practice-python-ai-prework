@@ -17,7 +17,7 @@ Twoje zadania:
 5. Ile dokumentów dostało każdą z etykiet?
 
 **Podpowiedź:**  
-Zajrzyj do dokumentacji słowa kluczowego `yield`, funkcji `functools.wraps` oraz parametru `return_exceptions` funkcji `asyncio.gather`. Dekorator dla funkcji `async` zwraca funkcję `async`, która używa `await`.
+Dekorator `retry` jest wyjaśniony krok po kroku w bonusie na końcu preworku. Zajrzyj też do dokumentacji słowa kluczowego `yield`, funkcji `functools.wraps` oraz parametru `return_exceptions` funkcji `asyncio.gather`. Dekorator dla funkcji `async` zwraca funkcję `async`, która używa `await`.
 
 &nbsp;
 
